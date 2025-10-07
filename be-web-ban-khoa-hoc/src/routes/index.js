@@ -1,0 +1,50 @@
+import authRoutes from "./auth.route.js";
+import userRoutes from "./user.route.js";
+import userBankAccountRoutes from "./user_bank_account.route.js";
+import instructorEarningRoutes from "./instructor_earning.route.js";
+import withdrawRequestRoutes from "./withdraw_request.route.js";
+import instructorRoutes from "./instructor.route.js";
+import adminRoutes from "./admin.route.js";
+import bannerRoutes from "./banner.route.js";
+import courseRoutes from "./course.route.js";
+import courseSectionRoutes from "./course_section.route.js";
+import courseLectureRoutes from "./course_lecture.route.js";
+import courseCommentRoutes from "./course_comment.route.js";
+import lectureProgressRoutes from "./lecture_progress.route.js";
+import courseEnrollmentRoutes from "./course_enrollment.route.js";
+import cartRoutes from "./cart.route.js";
+import paymentRoutes from "./payment.route.js";
+import favoriteCourseRoutes from "./favorite_course.route.js";
+import cateogyRoutes from "./category.route.js";
+import ratingRoutes from "./rating.route.js";
+import discountCodeRoutes from "./discount_code.route.js";
+import userNotificationRoutes from "./user_notification.route.js";
+import globalNotificationRoutes from "./global_notification.route.js";
+
+const CONTEXT_PATH = process.env.CONTEXT_PATH || "/api";
+function route(app) {
+  app.use(`${CONTEXT_PATH}/auth`, authRoutes);
+  app.use(`${CONTEXT_PATH}/users`, userRoutes);
+  app.use(`${CONTEXT_PATH}/user-bank-accounts`, userBankAccountRoutes);
+  app.use(`${CONTEXT_PATH}/instructor-earnings`, instructorEarningRoutes);
+  app.use(`${CONTEXT_PATH}/withdraw-requests`, withdrawRequestRoutes);
+  app.use(`${CONTEXT_PATH}/instructors`, instructorRoutes);
+  app.use(`${CONTEXT_PATH}/admin`, adminRoutes);
+  app.use(`${CONTEXT_PATH}/banners`, bannerRoutes);
+  app.use(`${CONTEXT_PATH}/courses`, courseRoutes);
+  app.use(`${CONTEXT_PATH}/course-sections`, courseSectionRoutes);
+  app.use(`${CONTEXT_PATH}/course-lectures`, courseLectureRoutes);
+  app.use(`${CONTEXT_PATH}/course-comments`, courseCommentRoutes);
+  app.use(`${CONTEXT_PATH}/lecture-progresses`, lectureProgressRoutes);
+  app.use(`${CONTEXT_PATH}/course-enrollments`, courseEnrollmentRoutes);
+  app.use(`${CONTEXT_PATH}/cart`, cartRoutes);
+  app.use(`${CONTEXT_PATH}/payments`, paymentRoutes);
+  app.use(`${CONTEXT_PATH}/favorite-courses`, favoriteCourseRoutes);
+  app.use(`${CONTEXT_PATH}/categories`, cateogyRoutes);
+  app.use(`${CONTEXT_PATH}/ratings`, ratingRoutes);
+  app.use(`${CONTEXT_PATH}/discount-codes`, discountCodeRoutes);
+  app.use(`${CONTEXT_PATH}/user-notifications`, userNotificationRoutes);
+  app.use(`${CONTEXT_PATH}/global-notifications`, globalNotificationRoutes);
+}
+
+export default route;
